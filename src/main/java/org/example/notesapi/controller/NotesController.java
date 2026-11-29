@@ -3,7 +3,6 @@ package org.example.notesapi.controller;
 import jakarta.validation.Valid;
 import org.example.notesapi.exception.NoteNotFoundException;
 import org.example.notesapi.records.NoteRequest;
-import org.example.notesapi.repository.NoteRepository;
 import org.example.notesapi.service.NoteService;
 import org.example.notesapi.entity.Note;
 import org.springframework.http.HttpStatus;
@@ -18,7 +17,7 @@ public class NotesController {
     private final NoteService noteService;
 
 
-    public NotesController(NoteService noteService, NoteRepository noteRepository) {
+    public NotesController(NoteService noteService) {
         this.noteService = noteService;
     }
 
